@@ -16,6 +16,7 @@ A set of helpers that simplfy work with disposable resources:
 * DisposableUnmanagedMemory - helper to manage unmanaged memory
 * DisposableSecurityString - helper to work with security strings
 * DisposableReaderWriterLockSlim - lightweight wrapper on ReaderWriterLockSlim
+
 ## Comparison
 * ComparableBase - a base class to implement comparision in a right way
 ## Expressions
