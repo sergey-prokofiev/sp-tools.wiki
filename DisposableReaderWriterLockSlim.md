@@ -27,6 +27,7 @@ finally
 So the wrapper provides some syntax sugar to manage locks.
 
 #How to use
+```C#
 using (var roLock = new DisposableReaderWriterLockSlim(lck, SlimLockMode.UpgradeableRead))
 {
 // now we have RO lock
@@ -36,3 +37,4 @@ using (var roLock = new DisposableReaderWriterLockSlim(lck, SlimLockMode.Upgrade
     }
 }
 Please mention that the wrapper does not manage lifetime of the lock object - it is manages scope of locking requests so are obligated to dispose the lock object in time.
+```
