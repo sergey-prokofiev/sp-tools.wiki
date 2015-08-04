@@ -12,7 +12,7 @@ This library simnplifies routing tasks handling on everyday .NET development. It
 # What's inside?
 ## Disposable helpers
 A set of helpers that simplfy work with disposable resources:
-* DisposableResource - base class for disposable resources that implements IDisposable interface in a right manner.
+* [DisposableResource](https://github.com/sergey-prokofiev/sp-tools/wiki/DisposableResource) - base class for disposable resources that implements IDisposable interface in a right manner.
 * DisposableUnmanagedMemory - helper to manage unmanaged memory
 * DisposableSecurityString - helper to work with security strings
 * DisposableReaderWriterLockSlim - lightweight wrapper on ReaderWriterLockSlim
