@@ -36,5 +36,5 @@ using (var roLock = new DisposableReaderWriterLockSlim(lck, SlimLockMode.Upgrade
         // now we have exclusive lock
     }
 }
-Please mention that the wrapper does not manage lifetime of the lock object - it is manages scope of locking requests so are obligated to dispose the lock object in time.
 ```
+Please mention that the wrapper does not manage lifetime of the lock object - it is manages scope of locking requests so are obligated to dispose the lock object in time.
