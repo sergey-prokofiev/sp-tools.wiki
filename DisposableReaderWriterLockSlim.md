@@ -31,7 +31,7 @@ So the wrapper provides some syntax sugar to manage locks.
 using (var roLock = new DisposableReaderWriterLockSlim(lck, SlimLockMode.UpgradeableRead))
 {
 // now we have RO lock
-    using (var roLock = new DisposableReaderWriterLockSlim(lck, SlimLockMode.Write))
+    using (var wLock = new DisposableReaderWriterLockSlim(lck, SlimLockMode.Write))
     {
         // now we have exclusive lock
     }
