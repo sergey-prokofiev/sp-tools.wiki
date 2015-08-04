@@ -13,23 +13,23 @@ This library simnplifies routing tasks handling on everyday .NET development. It
 ## Disposable helpers
 A set of helpers that simplfy work with disposable resources:
 * [DisposableResource](https://github.com/sergey-prokofiev/sp-tools/wiki/DisposableResource) - base class for disposable resources that implements IDisposable interface in a right manner.
-* DisposableUnmanagedMemory - helper to manage unmanaged memory
-* DisposableSecurityString - helper to work with security strings
-* DisposableReaderWriterLockSlim - lightweight wrapper on ReaderWriterLockSlim
+* [DisposableUnmanagedMemory](https://github.com/sergey-prokofiev/sp-tools/wiki/DisposableUnmanagedMemory) - helper to manage unmanaged memory
+* [DisposableSecurityString](https://github.com/sergey-prokofiev/sp-tools/wiki/DisposableSecurityString) - helper to work with security strings
+* [DisposableReaderWriterLockSlim](https://github.com/sergey-prokofiev/sp-tools/wiki/DisposableReaderWriterLockSlim) - lightweight wrapper on ReaderWriterLockSlim
 
 ## Comparison
-* ComparableBase - a base class to implement comparision in a right way
+* [ComparableBase](https://github.com/sergey-prokofiev/sp-tools/wiki/ComparableBase) - a base class to implement comparision in a right way
 
 ## Expressions
-* ExpressionUtils - helper to build dynamic linq queries
+* [ExpressionUtils](https://github.com/sergey-prokofiev/sp-tools/wiki/ExpressionUtils) - helper to build dynamic linq queries
 
 ## Validation
-* ParametersValidator - helper dedicated to simplify validation of methods paramaters
+* [ParametersValidator](https://github.com/sergey-prokofiev/sp-tools/wiki/ParametersValidator) - helper dedicated to simplify validation of methods paramaters
 
 ## Wrappers
 Some wrappers for unit testing
-* IFileSystemProxy - proxy on file system
-* IObjectMapper - wrapper for object mappers with implementation on AutoMapper
+* [IFileSystemProxy](https://github.com/sergey-prokofiev/sp-tools/wiki/IFileSystemProxy) - proxy on file system
+* [IObjectMapper](https://github.com/sergey-prokofiev/sp-tools/wiki/IObjectMapper) - wrapper for object mappers with implementation on AutoMapper
 
 ## Converters
-* StringBytesArrayTypeConverter - Converts the value of an string type into a byte array type. Usefull for application configuration.
+* [StringBytesArrayTypeConverter](https://github.com/sergey-prokofiev/sp-tools/wiki/StringBytesArrayTypeConverter) - Converts the value of an string type into a byte array type. Usefull for application configuration.
