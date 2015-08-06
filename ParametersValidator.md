@@ -30,3 +30,17 @@ void F(IMyInterfcace i1, string s1, IReadOInlyCollection<ImyAnotherInterface> c,
 }
 
 ```
+... or even with 1 parameter: 
+```C#
+void F(IMyInterfcace i1, string s1, IReadOInlyCollection<ImyAnotherInterface> c, Guid g)
+{
+    ParametersValidator.IsNotNull(() => i1);
+    ParametersValidator.IsNotNullOrWhiteSpace(() => s1);
+    ParametersValidator.IsNotNullOrEmpty(() => s1);
+    ParametersValidator.IsNotNullOrEmpty(()=>c);
+    ParametersValidator.IsNotEmpty(()=>g);
+//...
+}
+
+```
+One-parameter implementation may cause some performance issues. However it is based on [this article](http://www.minddriven.de/index.php/technology/dot-net/c-sharp/efficient-expression-values) and does not requre compiling of linq tree.
