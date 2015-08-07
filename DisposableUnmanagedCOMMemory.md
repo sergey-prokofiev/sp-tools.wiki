@@ -3,7 +3,7 @@ This class simplify handling of unmanaged memory. Generally you should not use u
 
 #How to use
 ```C#
-using (var m = new DisposableUnmanageCOMdMemory(1024))
+using (var m = new DisposableUnmanagedCOMMemory(1024))
 {
     // Memory is accessible with m.Handler property
 }
