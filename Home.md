@@ -14,6 +14,7 @@ This library simnplifies routing tasks handling on everyday .NET development. It
 A set of helpers that simplfy work with disposable resources:
 * [DisposableResource](https://github.com/sergey-prokofiev/sp-tools/wiki/DisposableResource) - base class for disposable resources that implements IDisposable interface in a right manner.
 * [DisposableUnmanagedMemory](https://github.com/sergey-prokofiev/sp-tools/wiki/DisposableUnmanagedMemory) - helper to manage unmanaged memory
+* [DisposableUnmanagedCOMMemory](https://github.com/sergey-prokofiev/sp-tools/wiki/DisposableUnmanagedCOMMemory) - helper to manage unmanaged memory using COM allocator
 * [DisposableSecurityString](https://github.com/sergey-prokofiev/sp-tools/wiki/DisposableSecurityString) - helper to work with security strings
 * [DisposableReaderWriterLockSlim](https://github.com/sergey-prokofiev/sp-tools/wiki/DisposableReaderWriterLockSlim) - lightweight wrapper on ReaderWriterLockSlim
 
