@@ -9,6 +9,6 @@ var str = new SecureString();
 //....
 using (var h = new DisposableSecurityString(str))
 {
-    // Secure string is accessible with h.DecriptedString property, that is disposed after using block finished.
+    // Secure string is accessible with h.DecryptedString property, that is disposed after using block finished.
 }
 ```
