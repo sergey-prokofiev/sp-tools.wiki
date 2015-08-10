@@ -17,6 +17,7 @@ A set of helpers that simplfy work with disposable resources:
 * [DisposableUnmanagedCOMMemory](https://github.com/sergey-prokofiev/sp-tools/wiki/DisposableUnmanagedCOMMemory) - helper to manage unmanaged memory using COM allocator
 * [DisposableSecurityString](https://github.com/sergey-prokofiev/sp-tools/wiki/DisposableSecurityString) - helper to work with security strings
 * [DisposableReaderWriterLockSlim](https://github.com/sergey-prokofiev/sp-tools/wiki/DisposableReaderWriterLockSlim) - lightweight wrapper on ReaderWriterLockSlim
+* [CompositeDisposable](https://github.com/sergey-prokofiev/sp-tools/wiki/CompositeDisposable) - dispose a collection of your disposables as a one object.
 
 ## Comparison
 * [ComparableBase](https://github.com/sergey-prokofiev/sp-tools/wiki/ComparableBase) - a base class to implement comparision in a right way
