@@ -5,12 +5,14 @@ using(var a = new A())
 {
     X();
 }
+```
 and like
 ```C#
 using(var a = new DisposableReaderWriterLockSlim(l, ReadMode.Write))
 {
    i++;
 }
+```
 are too verbose? Let's add more functional-style syntax sugar!
 
 #How to use
