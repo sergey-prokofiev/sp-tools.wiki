@@ -38,4 +38,4 @@ using (var roLock = new DisposableReaderWriterLockSlim(lck, SlimLockMode.Upgrade
 }
 ```
 Please mention that the wrapper does not manage lifetime of the lock object - it is manages scope of locking requests so are obligated to dispose the lock object in time.
-For me syntax sugar please review [DisposableExtensions](https://github.com/sergey-prokofiev/sp-tools/wiki/DisposableExtensions)
+For more syntax sugar please review [DisposableExtensions](https://github.com/sergey-prokofiev/sp-tools/wiki/DisposableExtensions)
