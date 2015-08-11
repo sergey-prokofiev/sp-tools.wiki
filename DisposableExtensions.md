@@ -21,6 +21,11 @@ are too verbose? Let's add more functional-style syntax sugar!
 ...
 val l = new ReaderWriterLockSlim();
 l.WithWriteLock( () => {i++;} );
+l.WithReadLock( () => {a = i;} ); //Overloads with timeouts are also supportable.
+
+//And not slim lock also supported
+val l = new ReaderWriterLock();
+l.WithWriteLock( () => {i++;} );
 l.WithReadLock( () => {a = i;} );
-//Overloads with timeouts are also supportable.
+
 ```
