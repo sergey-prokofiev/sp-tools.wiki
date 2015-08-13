@@ -37,3 +37,6 @@ Some wrappers for unit testing
 
 ## Converters
 * [StringBytesArrayTypeConverter](https://github.com/sergey-prokofiev/sp-tools/wiki/StringBytesArrayTypeConverter) - Converts the value of an string type into a byte array type. Usefull for application configuration.
+
+## Command Line Parser
+* [CommandLineParser](https://github.com/sergey-prokofiev/sp-tools/wiki/CommandLineParser) - simple command line parse.
