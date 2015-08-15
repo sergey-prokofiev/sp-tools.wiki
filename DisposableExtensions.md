@@ -23,7 +23,7 @@ val l = new ReaderWriterLockSlim();
 l.WithWriteLock( () => {i++;} );
 l.WithReadLock( () => {a = i;} ); //Overloads with timeouts are also supportable.
 
-//And now slim lock also supported
+//And now simple locks are also supported
 val l = new ReaderWriterLock();
 l.WithWriteLock( () => {i++;} );
 l.WithReadLock( () => {a = i;} );
