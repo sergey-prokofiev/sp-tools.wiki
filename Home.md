@@ -35,6 +35,7 @@ Some wrappers for unit testing
 * [IFileSystemProxy](https://github.com/sergey-prokofiev/sp-tools/wiki/IFileSystemProxy) - proxy on file system
 * [IObjectMapper](https://github.com/sergey-prokofiev/sp-tools/wiki/IObjectMapper) - wrapper for object mappers with implementation on AutoMapper
 * [IDateTimeProxy](https://github.com/sergey-prokofiev/sp-tools/wiki/IDateTimeProxy) - proxy on date time static members
+
 ## Converters
 * [StringBytesArrayTypeConverter](https://github.com/sergey-prokofiev/sp-tools/wiki/StringBytesArrayTypeConverter) - Converts the value of an string type into a byte array type. Usefull for application configuration.
 
