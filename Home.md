@@ -41,3 +41,6 @@ Some wrappers for unit testing
 
 ## Command Line Parser
 * [CommandLineParser](https://github.com/sergey-prokofiev/sp-tools/wiki/CommandLineParser) - simple command line parse.
+
+### Logging considerations
+The library do some logs. [Common Logging](https://github.com/net-commons/common-logging) is used to make logs. It supports most of popular log frameworks - please review it's documentation how to configure logs.
